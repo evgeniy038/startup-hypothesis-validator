@@ -1,6 +1,15 @@
 # Hypothesis Validator
 
+<p align="center">
+  <img src="./assets/hypothesis-validator-skill.png" alt="Hypothesis Validator skill flow from raw hypothesis through evidence engine to decision" width="100%">
+</p>
+
 A no-fluff AI agent skill for validating startup hypotheses with evidence, ICP clarity, money signals, and GTM reality checks.
+
+> **Note:** You can also use this skill directly in ChatGPT Pro / Extended Pro,
+> or with ChatGPT Deep Research in the browser. Open `references/`, use the
+> source prompt from `references/hypothesis-validator-v2.md` directly, then add
+> your hypothesis and context underneath it.
 
 ## How To Use
 
