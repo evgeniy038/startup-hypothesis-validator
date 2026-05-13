@@ -1,6 +1,6 @@
 # Hypothesis Validator
 
-Decision-grade startup hypothesis validation skill for AI agents.
+A no-fluff AI agent skill for validating startup hypotheses with evidence, ICP clarity, money signals, and GTM reality checks.
 
 ## How To Use
 
